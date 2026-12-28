@@ -1,0 +1,17 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "createdeco:block/zinc_catwalk"
+      }
+    },
+    {
+      "when": {
+        "bottom": "true"
+      },
+      "apply": {
+        "model": "createdeco:block/zinc_catwalk_support"
+      }
+    }
+  ]
+}

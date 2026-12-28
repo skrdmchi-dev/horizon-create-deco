@@ -1,0 +1,229 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "createdeco:industrial_iron_coin",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 4.0
+          }
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:survives_explosion"
+          },
+          {
+            "type": "minecraft:match_block",
+            "blocks": "createdeco:industrial_iron_coinstack",
+            "state": {
+              "layers": "1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "createdeco:industrial_iron_coin",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 8.0
+          }
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:survives_explosion"
+          },
+          {
+            "type": "minecraft:match_block",
+            "blocks": "createdeco:industrial_iron_coinstack",
+            "state": {
+              "layers": "2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "createdeco:industrial_iron_coin",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 12.0
+          }
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:survives_explosion"
+          },
+          {
+            "type": "minecraft:match_block",
+            "blocks": "createdeco:industrial_iron_coinstack",
+            "state": {
+              "layers": "3"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "createdeco:industrial_iron_coin",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 16.0
+          }
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:survives_explosion"
+          },
+          {
+            "type": "minecraft:match_block",
+            "blocks": "createdeco:industrial_iron_coinstack",
+            "state": {
+              "layers": "4"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "createdeco:industrial_iron_coin",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 20.0
+          }
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:survives_explosion"
+          },
+          {
+            "type": "minecraft:match_block",
+            "blocks": "createdeco:industrial_iron_coinstack",
+            "state": {
+              "layers": "5"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "createdeco:industrial_iron_coin",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 24.0
+          }
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:survives_explosion"
+          },
+          {
+            "type": "minecraft:match_block",
+            "blocks": "createdeco:industrial_iron_coinstack",
+            "state": {
+              "layers": "6"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "createdeco:industrial_iron_coin",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 28.0
+          }
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:survives_explosion"
+          },
+          {
+            "type": "minecraft:match_block",
+            "blocks": "createdeco:industrial_iron_coinstack",
+            "state": {
+              "layers": "7"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "createdeco:industrial_iron_coin",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 32.0
+          }
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:survives_explosion"
+          },
+          {
+            "type": "minecraft:match_block",
+            "blocks": "createdeco:industrial_iron_coinstack",
+            "state": {
+              "layers": "8"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

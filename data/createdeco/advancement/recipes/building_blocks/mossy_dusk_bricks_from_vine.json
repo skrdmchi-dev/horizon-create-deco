@@ -1,10 +1,4 @@
 {
-  "neoforge:conditions": [
-    {
-      "type": "physblock:addon",
-      "mod": "createdeco"
-    }
-  ],
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_item": {

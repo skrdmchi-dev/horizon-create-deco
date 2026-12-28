@@ -1,4 +1,4 @@
-id = "createdeco"
+﻿id = "createdeco"
 name = "Create Deco"
 version = "0.1.0"
 description = "Create Deco port for Horizon, connects to physblock API"
@@ -7,7 +7,6 @@ license = "CC0-1.0"
 api = "0.2"
 side = "both"
 capabilities = ["registries"]
-namespaces = ["createdeco"]
 
 [dependencies]
 physblock = "^0.1"

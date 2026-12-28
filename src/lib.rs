@@ -21,6 +21,7 @@ impl Hooks for CreateDeco {
             }
         }
         for metal in METALS {
+            api::register_pillar(r, &format!("createdeco:{metal}_sheet_metal"));
             let key = r.block_key(&format!("createdeco:{metal}_hull"));
             r.block_part(key, Hull);
             api::wrench::on_use(&format!("createdeco:{metal}_mesh_fence"), |host, u| {

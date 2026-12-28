@@ -18,9 +18,13 @@
       ]
     },
     "orientation": {
-      "type": "int",
-      "min": 1,
-      "max": 4
+      "type": "enum",
+      "values": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
     }
   },
   "default_state": {

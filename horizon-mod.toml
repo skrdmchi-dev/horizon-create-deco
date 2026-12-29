@@ -1,6 +1,6 @@
 id = "createdeco"
 name = "Create Deco"
-version = "0.1.0"
+version = "0.1.1"
 description = "Create Deco port for Horizon, connects to physblock API"
 authors = []
 license = "CC0-1.0"

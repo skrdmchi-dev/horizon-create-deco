@@ -2,7 +2,7 @@
   "credit": "Made with Blockbench",
   "textures": {
     "3": "createdeco:block/palettes/catwalks/andesite_catwalk_rail",
-    "particle": "createdeco:create_deco/andesite_catwalk_rail"
+    "particle": "createdeco:block/palettes/catwalks/andesite_catwalk_rail"
   },
   "elements": [
     {

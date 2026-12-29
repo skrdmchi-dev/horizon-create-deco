@@ -1,4 +1,4 @@
-﻿id = "createdeco"
+id = "createdeco"
 name = "Create Deco"
 version = "0.1.0"
 description = "Create Deco port for Horizon, connects to physblock API"
